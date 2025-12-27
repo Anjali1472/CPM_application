@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canar - Professional Profile Builder</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563EB',
+                        secondary: '#1E40AF',
+                        accent: '#10B981',
+                        warning: '#F59E0B',
+                        error: '#EF4444'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <!-- @COMPONENT: LandingPage -->
+    <div id="landing-page" class="min-h-screen">
+        <!-- Navigation -->
+        <nav class="bg-white shadow-sm border-b">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <h1 class="text-2xl font-bold text-primary">Canar</h1>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <button data-event="click:showSignIn" class="text-gray-600 hover:text-primary px-3 py-2 rounded-md text-sm font-medium">Sign In</button>
+                        <button data-event="click:showSignUp" class="bg-primary hover:bg-secondary text-white px-4 py-2 rounded-md text-sm font-medium">Get Started</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <div class="relative bg-white overflow-hidden">
+            <div class="max-w-7xl mx-auto">
+                <div class="relative z-10 pb-8 bg-white sm:pb-16 md:pb-20 lg:max-w-2xl lg:w-full lg:pb-28 xl:pb-32">
+                    <main class="mt-10 mx-auto max-w-7xl px-4 sm:mt-12 sm:px-6 md:mt-16 lg:mt-20 lg:px-8 xl:mt-28">
+                        <div class="sm:text-center lg:text-left">
+                            <h1 class="text-4xl tracking-tight font-bold text-gray-900 sm:text-5xl md:text-6xl">
+                                <span class="block xl:inline">Build Your</span>
+                                <span class="block text-primary xl:inline">Professional Profile</span>
+                            </h1>
+                            <p class="mt-3 text-base text-gray-500 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                                Create stunning professional profiles with our credit-based builder. Autosave, export to PDF, and share with the world.
+                            </p>
+                            <div class="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start">
+                                <div class="rounded-md shadow">
+                                    <button data-event="click:showSignUp" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-primary hover:bg-secondary md:py-4 md:text-lg md:px-10">
+                                        Start Building
+                                    </button>
+                                </div>
+                                <div class="mt-3 sm:mt-0 sm:ml-3">
+                                    <button data-event="click:showSignIn" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-primary bg-indigo-100 hover:bg-indigo-200 md:py-4 md:text-lg md:px-10">
+                                        Sign In
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </main>
+                </div>
+            </div>
+            <div class="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
+                <!-- Professional workspace scene with laptop showing profile builder interface -->
+                <img class="h-56 w-full object-cover sm:h-72 md:h-96 lg:w-full lg:h-full" src="https://images.unsplash.com/photo-1556740758-90de374c12ad?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Professional workspace">
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="py-12 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:text-center">
+                    <h2 class="text-base text-primary font-semibold tracking-wide uppercase">Features</h2>
+                    <p class="mt-2 text-3xl leading-8 font-bold tracking-tight text-gray-900 sm:text-4xl">
+                        Everything you need to build professional profiles
+                    </p>
+                </div>
+
+                <div class="mt-10">
+                    <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white">
+                                    <i class="fas fa-edit"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <dt class="text-lg leading-6 font-medium text-gray-900">Credit-Based Editing</dt>
+                                <dd class="mt-2 text-base text-gray-500">Smart autosave system with credit deduction. Only pay for what you edit.</dd>
+                            </div>
+                        </div>
+
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white">
+                                    <i class="fas fa-file-pdf"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <dt class="text-lg leading-6 font-medium text-gray-900">PDF Export</dt>
+                                <dd class="mt-2 text-base text-gray-500">Export your profile to professional PDF format for easy sharing.</dd>
+                            </div>
+                        </div>
+
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white">
+                                    <i class="fas fa-share-alt"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <dt class="text-lg leading-6 font-medium text-gray-900">Public Sharing</dt>
+                                <dd class="mt-2 text-base text-gray-500">Share your profile with unique URLs. Perfect for job applications.</dd>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- @END_COMPONENT: LandingPage -->
+
+    <!-- @COMPONENT: AuthenticationModal -->
+    <div id="auth-modal" class="fixed inset-0 bg-gray-600 bg-opacity-50 overflow-y-auto h-full w-full hidden z-50">
+        <div class="relative top-20 mx-auto p-5 border w-96 shadow-lg rounded-md bg-white">
+            <div class="mt-3">
+                <!-- Sign Up Form -->
+                <div id="signup-form" class="hidden">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-medium text-gray-900">Create Account</h3>
+                        <button data-event="click:closeModal" class="text-gray-400 hover:text-gray-600">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Email</label>
+                            <input data-mock="true" type="email" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary" placeholder="your@email.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Password</label>
+                            <input data-mock="true" type="password" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary" placeholder="••••••••">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Confirm Password</label>
+                            <input data-mock="true" type="password" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary" placeholder="••••••••">
+                        </div>
+                        <button data-event="click:handleSignUp" type="submit" class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary hover:bg-secondary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+                            Create Account
+                        </button>
+                        <p class="text-center text-sm text-gray-600">
+                            Already have an account? 
+                            <button data-event="click:switchToSignIn" type="button" class="font-medium text-primary hover:text-secondary">Sign in</button>
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Sign In Form -->
+                <div id="signin-form" class="hidden">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-medium text-gray-900">Sign In</h3>
+                        <button data-event="click:closeModal" class="text-gray-400 hover:text-gray-600">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Email</label>
+                            <input data-mock="true" type="email" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary" placeholder="your@email.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Password</label>
+                            <input data-mock="true" type="password" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary" placeholder="••••••••">
+                        </div>
+                        <button data-event="click:handleSignIn" type="submit" class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary hover:bg-secondary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+                            Sign In
+                        </button>
+                        <p class="text-center text-sm text-gray-600">
+                            Don't have an account? 
+                            <button data-event="click:switchToSignUp" type="button" class="font-medium text-primary hover:text-secondary">Sign up</button>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- @END_COMPONENT: AuthenticationModal -->
+
+    <!-- @COMPONENT: SubscriptionPage -->
+    <div id="subscription-page" class="min-h-screen bg-gray-50 py-12 hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">Choose Your Plan</h2>
+                <p class="mt-4 text-lg text-gray-600">Select a subscription to start building your professional profile</p>
+            </div>
+
+            <div class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-2 max-w-4xl mx-auto">
+                <!-- Basic Plan -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="px-6 py-8">
+                        <h3 class="text-2xl font-semibold text-gray-900">Basic</h3>
+                        <p class="mt-4 text-gray-600">Perfect for getting started with professional profiles</p>
+                        <div class="mt-8">
+                            <div class="flex items-baseline">
+                                <span class="text-5xl font-bold text-gray-900">₹1,999</span>
+                                <span class="ml-1 text-xl text-gray-500">/month</span>
+                            </div>
+                            <p class="mt-2 text-sm text-gray-500">500 credits included</p>
+                        </div>
+                        <ul class="mt-8 space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                <span class="ml-3 text-gray-600">500 editing credits</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                <span class="ml-3 text-gray-600">PDF export unlimited</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                <span class="ml-3 text-gray-600">Public profile sharing</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                <span class="ml-3 text-gray-600">Photo & CV upload</span>
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <button data-event="click:selectBasicPlan" class="w-full bg-primary hover:bg-secondary text-white py-3 px-4 rounded-md font-medium">
+                                Select Basic
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden border-2 border-primary">
+                    <div class="px-6 py-8">
+                        <div class="flex items-center justify-between">
+                            <h3 class="text-2xl font-semibold text-gray-900">Premium</h3>
+                            <span class="bg-primary text-white px-3 py-1 rounded-full text-xs font-medium">POPULAR</span>
+                        </div>
+                        <p class="mt-4 text-gray-600">Best value for power users who edit frequently</p>
+                        <div class="mt-8">
+                            <div class="flex items-baseline">
+                                <span class="text-5xl font-bold text-gray-900">₹2,999</span>
+                                <span class="ml-1 text-xl text-gray-500">/month</span>
+                            </div>
+                            <p class="mt-2 text-sm text-gray-500">1,000 credits included</p>
+                        </div>
+                        <ul class="mt-8 space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                <span class="ml-3 text-gray-600">1,000 editing credits</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                <span class="ml-3 text-gray-600">PDF export unlimited</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                <span class="ml-3 text-gray-600">Public profile sharing</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                <span class="ml-3 text-gray-600">Photo & CV upload</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                <span class="ml-3 text-gray-600">Priority support</span>
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <button data-event="click:selectPremiumPlan" class="w-full bg-primary hover:bg-secondary text-white py-3 px-4 rounded-md font-medium">
+                                Select Premium
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- @END_COMPONENT: SubscriptionPage -->
+
+    <!-- @COMPONENT: ProfileBuilderPage -->
+    <div id="profile-builder-page" class="min-h-screen bg-gray-50 hidden">
+        <!-- Header with Credit Counter -->
+        <div class="bg-white shadow-sm border-b sticky top-0 z-40">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+                    <div class="flex items-center">
+                        <h1 class="text-2xl font-bold text-primary">Canar</h1>
+                        <div class="ml-8 flex items-center space-x-4">
+                            <button data-event="click:switchToEditMode" class="text-primary hover:text-secondary font-medium">Edit Mode</button>
+                            <button data-event="click:switchToPreviewMode" class="text-gray-600 hover:text-primary font-medium">Preview</button>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <!-- Credit Counter -->
+                        <div class="flex items-center bg-gray-100 rounded-full px-4 py-2">
+                            <i class="fas fa-coins text-warning mr-2"></i>
+                            <span class="font-medium text-gray-900" data-bind="user.creditsRemaining">425</span>
+                            <span class="text-sm text-gray-600 ml-1">credits</span>
+                        </div>
+                        <button data-event="click:showCreditTopUp" class="bg-accent hover:bg-green-600 text-white px-4 py-2 rounded-md text-sm font-medium">
+                            <i class="fas fa-plus mr-2"></i>Buy Credits
+                        </button>
+                        <div class="flex items-center space-x-2">
+                            <button data-event="click:exportToPDF" class="bg-gray-600 hover:bg-gray-700 text-white px-4 py-2 rounded-md text-sm font-medium">
+                                <i class="fas fa-file-pdf mr-2"></i>Export PDF
+                            </button>
+                            <button data-event="click:shareProfile" class="bg-primary hover:bg-secondary text-white px-4 py-2 rounded-md text-sm font-medium">
+                                <i class="fas fa-share mr-2"></i>Share
+                            </button>
+                        </div>
+                        <div class="ml-4">
+                            <button data-event="click:showUserMenu" class="flex items-center text-sm rounded-full focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+                                <img data-mock-image="true" class="h-8 w-8 rounded-full" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&h=150" alt="Profile picture">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Profile Sections (Left Column) -->
+                <div class="lg:col-span-2 space-y-8">
+                    <!-- Personal Information Section -->
+                    <div class="bg-white rounded-lg shadow-sm border">
+                        <div class="px-6 py-4 border-b border-gray-200">
+                            <h3 class="text-lg font-medium text-gray-900">Personal Information</h3>
+                        </div>
+                        <div class="p-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700">Full Name</label>
+                                    <input data-bind="profile.name" data-event="input:handleAutosave" data-mock="true" type="text" value="John Doe" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700">Email</label>
+                                    <input data-bind="profile.email" data-event="input:handleAutosave" data-mock="true" type="email" value="john.doe@example.com" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">
+                                </div>
+                            </div>
+                            <div class="mt-6">
+                                <label class="block text-sm font-medium text-gray-700">Professional Bio</label>
+                                <textarea data-bind="profile.bio" data-event="input:handleAutosave" data-mock="true" rows="4" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary" placeholder="Tell us about yourself...">Experienced software developer with a passion for building scalable web applications. Specialized in React, Node.js, and cloud technologies.</textarea>
+                            </div>
+                            <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700">Profile Photo</label>
+                                    <div class="mt-1 flex items-center space-x-4">
+                                        <img data-mock-image="true" class="h-16 w-16 rounded-full object-cover" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&h=150" alt="Profile photo">
+                                        <button data-event="click:uploadPhoto" data-implementation="Use ObjectUploader component here" class="bg-white border border-gray-300 rounded-md py-2 px-3 text-sm font-medium text-gray-700 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+                                            Change Photo
+                                        </button>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700">Resume/CV</label>
+                                    <div class="mt-1">
+                                        <button data-event="click:uploadCV" data-implementation="Use ObjectUploader component here" class="w-full border-2 border-dashed border-gray-300 rounded-md py-4 px-6 text-center hover:border-gray-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+                                            <i class="fas fa-upload text-gray-400 text-2xl mb-2"></i>
+                                            <p class="text-sm text-gray-600">Upload your CV (PDF, DOC)</p>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education Section -->
+                    <div class="bg-white rounded-lg shadow-sm border">
+                        <div class="px-6 py-4 border-b border-gray-200 flex justify-between items-center">
+                            <h3 class="text-lg font-medium text-gray-900">Education</h3>
+                            <button data-event="click:addEducation" class="bg-primary hover:bg-secondary text-white px-4 py-2 rounded-md text-sm font-medium">
+                                <i class="fas fa-plus mr-2"></i>Add Education
+                            </button>
+                        </div>
+                        <div class="p-6">
+                            <!-- @MAP: education.map(item => ( -->
+                            <div class="border-b border-gray-200 pb-6 mb-6 last:border-b-0 last:pb-0 last:mb-0">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700">Degree</label>
+                                        <input data-bind="education.degree" data-event="input:handleAutosave" data-mock="true" type="text" value="Bachelor of Computer Science" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700">University</label>
+                                        <input data-bind="education.university" data-event="input:handleAutosave" data-mock="true" type="text" value="Stanford University" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700">Duration</label>
+                                        <input data-bind="education.duration" data-event="input:handleAutosave" data-mock="true" type="text" value="2018 - 2022" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">
+                                    </div>
+                                    <div class="flex items-end">
+                                        <button data-event="click:removeEducation" class="text-error hover:text-red-700 text-sm font-medium">
+                                            <i class="fas fa-trash mr-1"></i>Remove
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- @END_MAP )) -->
+                        </div>
+                    </div>
+
+                    <!-- Projects Section -->
+                    <div class="bg-white rounded-lg shadow-sm border">
+                        <div class="px-6 py-4 border-b border-gray-200 flex justify-between items-center">
+                            <h3 class="text-lg font-medium text-gray-900">Projects</h3>
+                            <button data-event="click:addProject" class="bg-primary hover:bg-secondary text-white px-4 py-2 rounded-md text-sm font-medium">
+                                <i class="fas fa-plus mr-2"></i>Add Project
+                            </button>
+                        </div>
+                        <div class="p-6">
+                            <!-- @MAP: projects.map(project => ( -->
+                            <div class="border-b border-gray-200 pb-6 mb-6 last:border-b-0 last:pb-0 last:mb-0">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700">Project Name</label>
+                                        <input data-bind="project.name" data-event="input:handleAutosave" data-mock="true" type="text" value="E-commerce Platform" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700">Project Link</label>
+                                        <input data-bind="project.link" data-event="input:handleAutosave" data-mock="true" type="url" value="https://github.com/johndoe/ecommerce" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">
+                                    </div>
+                                </div>
+                                <div class="mt-4">
+                                    <label class="block text-sm font-medium text-gray-700">Description</label>
+                                    <textarea data-bind="project.description" data-event="input:handleAutosave" data-mock="true" rows="3" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">Full-stack e-commerce platform built with React and Node.js, featuring payment integration and real-time inventory management.</textarea>
+                                </div>
+                                <div class="mt-4 flex justify-between items-center">
+                                    <input data-bind="project.duration" data-event="input:handleAutosave" data-mock="true" type="text" value="3 months" placeholder="Duration" class="px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary w-32">
+                                    <button data-event="click:removeProject" class="text-error hover:text-red-700 text-sm font-medium">
+                                        <i class="fas fa-trash mr-1"></i>Remove
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- @END_MAP )) -->
+                        </div>
+                    </div>
+
+                    <!-- Skills Section -->
+                    <div class="bg-white rounded-lg shadow-sm border">
+                        <div class="px-6 py-4 border-b border-gray-200 flex justify-between items-center">
+                            <h3 class="text-lg font-medium text-gray-900">Skills</h3>
+                            <button data-event="click:addSkill" class="bg-primary hover:bg-secondary text-white px-4 py-2 rounded-md text-sm font-medium">
+                                <i class="fas fa-plus mr-2"></i>Add Skill
+                            </button>
+                        </div>
+                        <div class="p-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <!-- @MAP: skills.map(skill => ( -->
+                                <div class="flex items-center justify-between p-4 border border-gray-200 rounded-lg">
+                                    <div class="flex-grow">
+                                        <input data-bind="skill.name" data-event="input:handleAutosave" data-mock="true" type="text" value="React.js" class="font-medium text-gray-900 bg-transparent border-none focus:outline-none focus:ring-2 focus:ring-primary rounded px-2 py-1">
+                                        <select data-bind="skill.proficiency" data-event="change:handleAutosave" data-mock="true" class="mt-1 block w-full bg-transparent border-none text-sm text-gray-600 focus:outline-none focus:ring-2 focus:ring-primary rounded px-2 py-1">
+                                            <option value="Beginner">Beginner</option>
+                                            <option value="Intermediate">Intermediate</option>
+                                            <option value="Advanced" selected>Advanced</option>
+                                            <option value="Expert">Expert</option>
+                                        </select>
+                                    </div>
+                                    <button data-event="click:removeSkill" class="text-error hover:text-red-700 ml-2">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                                <!-- @END_MAP )) -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Section -->
+                    <div class="bg-white rounded-lg shadow-sm border">
+                        <div class="px-6 py-4 border-b border-gray-200 flex justify-between items-center">
+                            <h3 class="text-lg font-medium text-gray-900">Experience</h3>
+                            <button data-event="click:addExperience" class="bg-primary hover:bg-secondary text-white px-4 py-2 rounded-md text-sm font-medium">
+                                <i class="fas fa-plus mr-2"></i>Add Experience
+                            </button>
+                        </div>
+                        <div class="p-6">
+                            <!-- @MAP: experiences.map(experience => ( -->
+                            <div class="border-b border-gray-200 pb-6 mb-6 last:border-b-0 last:pb-0 last:mb-0">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700">Role</label>
+                                        <input data-bind="experience.role" data-event="input:handleAutosave" data-mock="true" type="text" value="Senior Frontend Developer" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700">Company</label>
+                                        <input data-bind="experience.company" data-event="input:handleAutosave" data-mock="true" type="text" value="Tech Solutions Inc." class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">
+                                    </div>
+                                </div>
+                                <div class="mt-4">
+                                    <label class="block text-sm font-medium text-gray-700">Duration</label>
+                                    <input data-bind="experience.duration" data-event="input:handleAutosave" data-mock="true" type="text" value="Jan 2022 - Present" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">
+                                </div>
+                                <div class="mt-4">
+                                    <label class="block text-sm font-medium text-gray-700">Description</label>
+                                    <textarea data-bind="experience.description" data-event="input:handleAutosave" data-mock="true" rows="4" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary focus:border-primary">Led development of customer-facing web applications serving 100k+ users. Implemented modern React patterns, optimized performance, and mentored junior developers.</textarea>
+                                </div>
+                                <div class="mt-4 flex justify-end">
+                                    <button data-event="click:removeExperience" class="text-error hover:text-red-700 text-sm font-medium">
+                                        <i class="fas fa-trash mr-1"></i>Remove
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- @END_MAP )) -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Preview (Right Column) -->
+                <div class="lg:col-span-1">
+                    <div class="sticky top-24">
+                        <div class="bg-white rounded-lg shadow-sm border">
+                            <div class="px-6 py-4 border-b border-gray-200">
+                                <h3 class="text-lg font-medium text-gray-900">Live Preview</h3>
+                            </div>
+                            <div class="p-6">
+                                <div class="text-center">
+                                    <img data-mock-image="true" class="mx-auto h-20 w-20 rounded-full" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&h=150" alt="Profile photo">
+                                    <h4 class="mt-4 text-xl font-semibold text-gray-900" data-bind="profile.name">John Doe</h4>
+                                    <p class="text-gray-600" data-bind="profile.email">john.doe@example.com</p>
+                                    <p class="mt-3 text-sm text-gray-700" data-bind="profile.bio">Experienced software developer with a passion for building scalable web applications...</p>
+                                </div>
+
+                                <div class="mt-6 space-y-4">
+                                    <div>
+                                        <h5 class="text-sm font-medium text-gray-900 mb-2">Skills</h5>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary text-white">React.js</span>
+                                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary text-white">Node.js</span>
+                                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary text-white">TypeScript</span>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h5 class="text-sm font-medium text-gray-900 mb-2">Latest Experience</h5>
+                                        <div class="text-sm">
+                                            <p class="font-medium">Senior Frontend Developer</p>
+                                            <p class="text-gray-600">Tech Solutions Inc.</p>
+                                            <p class="text-xs text-gray-500">Jan 2022 - Present</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Autosave Status Toast -->
+        <!-- @STATE: showAutosaveStatus:boolean = false -->
+        <div id="autosave-toast" class="fixed bottom-4 right-4 bg-accent text-white px-4 py-2 rounded-md shadow-lg hidden">
+            <div class="flex items-center">
+                <i class="fas fa-check-circle mr-2"></i>
+                <span>Saved ✓ (Credits left: <span data-bind="user.creditsRemaining">420</span>)</span>
+            </div>
+        </div>
+    </div>
+    <!-- @END_COMPONENT: ProfileBuilderPage -->
+
+    <!-- @COMPONENT: CreditTopUpModal -->
+    <div id="credit-topup-modal" class="fixed inset-0 bg-gray-600 bg-opacity-50 overflow-y-auto h-full w-full hidden z-50">
+        <div class="relative top-20 mx-auto p-5 border w-96 shadow-lg rounded-md bg-white">
+            <div class="mt-3">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-lg font-medium text-gray-900">Buy More Credits</h3>
+                    <button data-event="click:closeCreditModal" class="text-gray-400 hover:text-gray-600">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="bg-gray-50 p-4 rounded-lg mb-6">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-gray-600">Current Credits:</span>
+                        <span class="font-semibold text-gray-900" data-bind="user.creditsRemaining">425</span>
+                    </div>
+                </div>
+
+                <div class="bg-white border-2 border-primary rounded-lg p-4 mb-6">
+                    <div class="text-center">
+                        <h4 class="text-lg font-semibold text-gray-900">Extra Credits Top-Up</h4>
+                        <div class="mt-2">
+                            <span class="text-3xl font-bold text-gray-900">₹500</span>
+                        </div>
+                        <p class="text-gray-600 mt-1">100 additional credits</p>
+                        <ul class="mt-4 text-sm text-gray-600 space-y-1">
+                            <li>• 20 additional profile edits</li>
+                            <li>• Instant credit top-up</li>
+                            <li>• No expiration date</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <button data-event="click:purchaseCredits" class="w-full bg-primary hover:bg-secondary text-white py-3 px-4 rounded-md font-medium">
+                    Purchase Credits - ₹500
+                </button>
+
+                <p class="text-xs text-gray-500 mt-4 text-center">
+                    Credits will be added to your account instantly after payment
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- @END_COMPONENT: CreditTopUpModal -->
+
+    <!-- @COMPONENT: ShareProfileModal -->
+    <div id="share-profile-modal" class="fixed inset-0 bg-gray-600 bg-opacity-50 overflow-y-auto h-full w-full hidden z-50">
+        <div class="relative top-20 mx-auto p-5 border w-96 shadow-lg rounded-md bg-white">
+            <div class="mt-3">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-lg font-medium text-gray-900">Share Your Profile</h3>
+                    <button data-event="click:closeShareModal" class="text-gray-400 hover:text-gray-600">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Public Profile URL</label>
+                    <div class="flex">
+                        <input data-bind="profile.shareUrl" data-mock="true" type="text" value="https://canar.com/profile/share/johndoe" class="flex-1 px-3 py-2 border border-gray-300 rounded-l-md bg-gray-50" readonly>
+                        <button data-event="click:copyProfileUrl" class="bg-primary hover:bg-secondary text-white px-4 py-2 rounded-r-md">
+                            <i class="fas fa-copy"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <button data-event="click:shareLinkedIn" class="flex items-center justify-center py-2 px-4 border border-gray-300 rounded-md hover:bg-gray-50">
+                        <i class="fab fa-linkedin text-blue-600 mr-2"></i>
+                        LinkedIn
+                    </button>
+                    <button data-event="click:shareTwitter" class="flex items-center justify-center py-2 px-4 border border-gray-300 rounded-md hover:bg-gray-50">
+                        <i class="fab fa-twitter text-blue-400 mr-2"></i>
+                        Twitter
+                    </button>
+                    <button data-event="click:shareEmail" class="flex items-center justify-center py-2 px-4 border border-gray-300 rounded-md hover:bg-gray-50">
+                        <i class="fas fa-envelope text-gray-600 mr-2"></i>
+                        Email
+                    </button>
+                    <button data-event="click:generateQR" class="flex items-center justify-center py-2 px-4 border border-gray-300 rounded-md hover:bg-gray-50">
+                        <i class="fas fa-qrcode text-gray-600 mr-2"></i>
+                        QR Code
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- @END_COMPONENT: ShareProfileModal -->
+
+    <script>
+        // TODO: Implement business logic, API calls, and state management
+        (function() {
+            // Page navigation state
+            let currentPage = 'landing';
+            
+            // Mock user state
+            let userState = {
+                isAuthenticated: false,
+                hasSubscription: false,
+                creditsRemaining: 425,
+                currentPlan: null
+            };
+
+            // Page management
+            function showPage(pageId) {
+                document.querySelectorAll('[id$="-page"]').forEach(page => {
+                    page.classList.add('hidden');
+                });
+                document.getElementById(pageId + '-page').classList.remove('hidden');
+                currentPage = pageId;
+            }
+
+            // Modal management  
+            function showModal(modalId) {
+                document.getElementById(modalId).classList.remove('hidden');
+            }
+
+            function hideModal(modalId) {
+                document.getElementById(modalId).classList.add('hidden');
+            }
+
+            // Authentication form switching
+            function showAuthForm(formType) {
+                document.getElementById('signup-form').classList.add('hidden');
+                document.getElementById('signin-form').classList.add('hidden');
+                document.getElementById(formType + '-form').classList.remove('hidden');
+                showModal('auth-modal');
+            }
+
+            // Autosave simulation
+            function simulateAutosave() {
+                if (userState.creditsRemaining >= 5) {
+                    userState.creditsRemaining -= 5;
+                    updateCreditDisplay();
+                    showAutosaveSuccess();
+                } else {
+                    showInsufficientCreditsError();
+                }
+            }
+
+            function updateCreditDisplay() {
+                document.querySelectorAll('[data-bind="user.creditsRemaining"]').forEach(el => {
+                    el.textContent = userState.creditsRemaining;
+                });
+            }
+
+            function showAutosaveSuccess() {
+                const toast = document.getElementById('autosave-toast');
+                toast.classList.remove('hidden');
+                setTimeout(() => toast.classList.add('hidden'), 3000);
+            }
+
+            function showInsufficientCreditsError() {
+                alert('Insufficient credits. Please top-up or subscribe.');
+            }
+
+            // Event listeners for navigation
+            document.addEventListener('click', function(e) {
+                const target = e.target.closest('[data-event*="click:"]');
+                if (!target) return;
+
+                const event = target.getAttribute('data-event');
+                
+                switch(event) {
+                    case 'click:showSignIn':
+                        showAuthForm('signin');
+                        break;
+                    case 'click:showSignUp':
+                        showAuthForm('signup');
+                        break;
+                    case 'click:switchToSignIn':
+                        showAuthForm('signin');
+                        break;
+                    case 'click:switchToSignUp':
+                        showAuthForm('signup');
+                        break;
+                    case 'click:closeModal':
+                        hideModal('auth-modal');
+                        break;
+                    case 'click:handleSignUp':
+                    case 'click:handleSignIn':
+                        e.preventDefault();
+                        userState.isAuthenticated = true;
+                        hideModal('auth-modal');
+                        showPage('subscription');
+                        break;
+                    case 'click:selectBasicPlan':
+                    case 'click:selectPremiumPlan':
+                        userState.hasSubscription = true;
+                        userState.currentPlan = event.includes('Basic') ? 'Basic' : 'Premium';
+                        userState.creditsRemaining = event.includes('Basic') ? 500 : 1000;
+                        updateCreditDisplay();
+                        showPage('profile-builder');
+                        break;
+                    case 'click:showCreditTopUp':
+                        showModal('credit-topup-modal');
+                        break;
+                    case 'click:closeCreditModal':
+                        hideModal('credit-topup-modal');
+                        break;
+                    case 'click:purchaseCredits':
+                        userState.creditsRemaining += 100;
+                        updateCreditDisplay();
+                        hideModal('credit-topup-modal');
+                        alert('Credits purchased successfully!');
+                        break;
+                    case 'click:shareProfile':
+                        showModal('share-profile-modal');
+                        break;
+                    case 'click:closeShareModal':
+                        hideModal('share-profile-modal');
+                        break;
+                    case 'click:copyProfileUrl':
+                        navigator.clipboard.writeText('https://canar.com/profile/share/johndoe');
+                        alert('Profile URL copied to clipboard!');
+                        break;
+                    case 'click:exportToPDF':
+                        alert('Exporting profile to PDF...');
+                        break;
+                }
+            });
+
+            // Autosave simulation on input
+            document.addEventListener('input', function(e) {
+                const target = e.target.closest('[data-event*="handleAutosave"]');
+                if (target && userState.hasSubscription) {
+                    clearTimeout(window.autosaveTimeout);
+                    window.autosaveTimeout = setTimeout(() => {
+                        simulateAutosave();
+                    }, 1000); // Debounced autosave
+                }
+            });
+
+            // Initialize credit display
+            updateCreditDisplay();
+        })();
+    </script>
+</body>
+</html>

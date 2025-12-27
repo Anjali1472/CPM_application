@@ -63,6 +63,13 @@ export default function ProfileBuilderPage() {
   const { user } = useAuth();
   const { toast } = useToast();
 
+  const [profileDraft, setProfileDraft] = useState<{
+  name?: string;
+  email?: string;
+  bio?: string;
+}>({});
+
+
   const { data: profile, isLoading } = useQuery<ProfileData>({
     queryKey: ["/api/profile"],
   });
